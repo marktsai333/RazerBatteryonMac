@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		D211EAD02D79BB9E0003CCEC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D211EAB62D79BB9D0003CCEC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D211EABD2D79BB9D0003CCEC;
+			remoteInfo = RazerBattery;
+		};
+		D211EADA2D79BB9E0003CCEC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D211EAB62D79BB9D0003CCEC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D211EABD2D79BB9D0003CCEC;
+			remoteInfo = RazerBattery;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D211EABE2D79BB9D0003CCEC /* RazerBattery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RazerBattery.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D211EACF2D79BB9E0003CCEC /* RazerBatteryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RazerBatteryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D211EAD92D79BB9E0003CCEC /* RazerBatteryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RazerBatteryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D211EAC02D79BB9D0003CCEC /* RazerBattery */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RazerBattery;
+			sourceTree = "<group>";
+		};
+		D211EAD22D79BB9E0003CCEC /* RazerBatteryTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RazerBatteryTests;
+			sourceTree = "<group>";
+		};
+		D211EADC2D79BB9E0003CCEC /* RazerBatteryUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RazerBatteryUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D211EABB2D79BB9D0003CCEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D211EACC2D79BB9E0003CCEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D211EAD62D79BB9E0003CCEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D211EAB52D79BB9D0003CCEC = {
+			isa = PBXGroup;
+			children = (
+				D211EAC02D79BB9D0003CCEC /* RazerBattery */,
+				D211EAD22D79BB9E0003CCEC /* RazerBatteryTests */,
+				D211EADC2D79BB9E0003CCEC /* RazerBatteryUITests */,
+				D211EABF2D79BB9D0003CCEC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D211EABF2D79BB9D0003CCEC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D211EABE2D79BB9D0003CCEC /* RazerBattery.app */,
+				D211EACF2D79BB9E0003CCEC /* RazerBatteryTests.xctest */,
+				D211EAD92D79BB9E0003CCEC /* RazerBatteryUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D211EABD2D79BB9D0003CCEC /* RazerBattery */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D211EAE32D79BB9E0003CCEC /* Build configuration list for PBXNativeTarget "RazerBattery" */;
+			buildPhases = (
+				D211EABA2D79BB9D0003CCEC /* Sources */,
+				D211EABB2D79BB9D0003CCEC /* Frameworks */,
+				D211EABC2D79BB9D0003CCEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D211EAC02D79BB9D0003CCEC /* RazerBattery */,
+			);
+			name = RazerBattery;
+			packageProductDependencies = (
+			);
+			productName = RazerBattery;
+			productReference = D211EABE2D79BB9D0003CCEC /* RazerBattery.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D211EACE2D79BB9E0003CCEC /* RazerBatteryTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D211EAE62D79BB9E0003CCEC /* Build configuration list for PBXNativeTarget "RazerBatteryTests" */;
+			buildPhases = (
+				D211EACB2D79BB9E0003CCEC /* Sources */,
+				D211EACC2D79BB9E0003CCEC /* Frameworks */,
+				D211EACD2D79BB9E0003CCEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D211EAD12D79BB9E0003CCEC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D211EAD22D79BB9E0003CCEC /* RazerBatteryTests */,
+			);
+			name = RazerBatteryTests;
+			packageProductDependencies = (
+			);
+			productName = RazerBatteryTests;
+			productReference = D211EACF2D79BB9E0003CCEC /* RazerBatteryTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D211EAD82D79BB9E0003CCEC /* RazerBatteryUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D211EAE92D79BB9E0003CCEC /* Build configuration list for PBXNativeTarget "RazerBatteryUITests" */;
+			buildPhases = (
+				D211EAD52D79BB9E0003CCEC /* Sources */,
+				D211EAD62D79BB9E0003CCEC /* Frameworks */,
+				D211EAD72D79BB9E0003CCEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D211EADB2D79BB9E0003CCEC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D211EADC2D79BB9E0003CCEC /* RazerBatteryUITests */,
+			);
+			name = RazerBatteryUITests;
+			packageProductDependencies = (
+			);
+			productName = RazerBatteryUITests;
+			productReference = D211EAD92D79BB9E0003CCEC /* RazerBatteryUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D211EAB62D79BB9D0003CCEC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					D211EABD2D79BB9D0003CCEC = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					D211EACE2D79BB9E0003CCEC = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D211EABD2D79BB9D0003CCEC;
+					};
+					D211EAD82D79BB9E0003CCEC = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D211EABD2D79BB9D0003CCEC;
+					};
+				};
+			};
+			buildConfigurationList = D211EAB92D79BB9D0003CCEC /* Build configuration list for PBXProject "RazerBattery" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D211EAB52D79BB9D0003CCEC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D211EABF2D79BB9D0003CCEC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D211EABD2D79BB9D0003CCEC /* RazerBattery */,
+				D211EACE2D79BB9E0003CCEC /* RazerBatteryTests */,
+				D211EAD82D79BB9E0003CCEC /* RazerBatteryUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D211EABC2D79BB9D0003CCEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D211EACD2D79BB9E0003CCEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D211EAD72D79BB9E0003CCEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D211EABA2D79BB9D0003CCEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D211EACB2D79BB9E0003CCEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D211EAD52D79BB9E0003CCEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D211EAD12D79BB9E0003CCEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D211EABD2D79BB9D0003CCEC /* RazerBattery */;
+			targetProxy = D211EAD02D79BB9E0003CCEC /* PBXContainerItemProxy */;
+		};
+		D211EADB2D79BB9E0003CCEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D211EABD2D79BB9D0003CCEC /* RazerBattery */;
+			targetProxy = D211EADA2D79BB9E0003CCEC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D211EAE12D79BB9E0003CCEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D211EAE22D79BB9E0003CCEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D211EAE42D79BB9E0003CCEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = RazerBattery/RazerBattery.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RazerBattery/Preview Content\"";
+				DEVELOPMENT_TEAM = Y33R5293ZJ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marktsai333.RazerBattery;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D211EAE52D79BB9E0003CCEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = RazerBattery/RazerBattery.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RazerBattery/Preview Content\"";
+				DEVELOPMENT_TEAM = Y33R5293ZJ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marktsai333.RazerBattery;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D211EAE72D79BB9E0003CCEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y33R5293ZJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marktsai333.RazerBatteryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RazerBattery.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RazerBattery";
+			};
+			name = Debug;
+		};
+		D211EAE82D79BB9E0003CCEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y33R5293ZJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marktsai333.RazerBatteryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RazerBattery.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RazerBattery";
+			};
+			name = Release;
+		};
+		D211EAEA2D79BB9E0003CCEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y33R5293ZJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marktsai333.RazerBatteryUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = RazerBattery;
+			};
+			name = Debug;
+		};
+		D211EAEB2D79BB9E0003CCEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y33R5293ZJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marktsai333.RazerBatteryUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = RazerBattery;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D211EAB92D79BB9D0003CCEC /* Build configuration list for PBXProject "RazerBattery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D211EAE12D79BB9E0003CCEC /* Debug */,
+				D211EAE22D79BB9E0003CCEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D211EAE32D79BB9E0003CCEC /* Build configuration list for PBXNativeTarget "RazerBattery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D211EAE42D79BB9E0003CCEC /* Debug */,
+				D211EAE52D79BB9E0003CCEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D211EAE62D79BB9E0003CCEC /* Build configuration list for PBXNativeTarget "RazerBatteryTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D211EAE72D79BB9E0003CCEC /* Debug */,
+				D211EAE82D79BB9E0003CCEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D211EAE92D79BB9E0003CCEC /* Build configuration list for PBXNativeTarget "RazerBatteryUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D211EAEA2D79BB9E0003CCEC /* Debug */,
+				D211EAEB2D79BB9E0003CCEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D211EAB62D79BB9D0003CCEC /* Project object */;
+}
